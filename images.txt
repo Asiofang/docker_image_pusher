@@ -1,1 +1,1 @@
-pomerium/pomerium:latest
+pomerium/verify:latest
