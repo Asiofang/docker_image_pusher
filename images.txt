@@ -1,1 +1,1 @@
-pomerium/verify:latest
+certbot/certbot:latest
